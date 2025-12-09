@@ -1,0 +1,30 @@
+body::before {
+    display: block;
+    content: '';
+    height: 60px;
+  }
+  
+  #map {
+    height: 100%;
+    min-height: 300px;
+  }
+  
+  /* THIS MAKES YOUR SHOWCASE IMAGE SMALLER */
+  .custom-profile-img {
+      /* Set a small maximum size */
+      max-width: 200px; 
+      height: auto; 
+      width: auto;
+      /* Center the image within its column on larger screens */
+      margin: 0 auto; 
+      display: block;
+      /* Optional: Add some spacing below it */
+      margin-bottom: 20px;
+  }
+  
+  /* Adjust size for the profile card image */
+  .card-profile-img {
+      width: 100px !important; 
+      height: 100px !important;
+      object-fit: cover;
+  }
